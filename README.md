@@ -1,4 +1,4 @@
-# The Bowery — Restaurant Website
+# Roosters — Restaurant Website
 
 Modern fine-dining site with a menu, a "New on the Menu" showcase, table booking, opening hours and contact details. Built with React + Vite.
 
