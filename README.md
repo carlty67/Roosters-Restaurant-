@@ -1,4 +1,5 @@
 # Roosters — Restaurant Website
+**THIS IS NOT THE OFFICIAL WEBSITE, JUST A PERSONAL PROTOTYPE**
 url: https://roostersrestaurant.netlify.app
 Modern fine-dining site with a menu, a "New on the Menu" showcase, table booking, opening hours and contact details. Built with React + Vite.
 
